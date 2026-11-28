@@ -1,5 +1,5 @@
 # Opportunity screener — open items
-_Updated 2026-11-27 · 597 open of 664 logged_
+_Updated 2026-11-28 · 608 open of 675 logged_
 
 | Deadline | Fit | Title | Source |
 |---|---|---|---|
@@ -600,3 +600,14 @@ _Updated 2026-11-27 · 597 open of 664 logged_
 | rolling | — | [Consultancy to Develop and Produce an Accessible Multimedia Advocacy Campaign](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52166) | UNDP notices |
 | rolling | — | [Recruitment of Higher Education Institution](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52151) | UNDP notices |
 | rolling | — | [RECRUTEMENT D’UN CABINET D’ARCHITECTURE OU DE GENIE CIVIL POUR L’EVALUATION TECH](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52156) | UNDP notices |
+| rolling | — | [Who Funds Maternal Health in Nigeria? 6 Foundations for Community Health NGOs to Research](https://www2.fundsforngos.org/articles-searching-grants-and-donors/who-funds-maternal-health-in-nigeria-6-foundations-for-community-health-ngos-to-research/) | fundsforNGOs |
+| rolling | — | [7 Clauses African NGOs Should Review Before Signing a Subgrant Agreement](https://www2.fundsforngos.org/articles-searching-grants-and-donors/7-clauses-african-ngos-should-review-before-signing-a-subgrant-agreement/) | fundsforNGOs |
+| rolling | — | [8 European Foundations That Make Grants to African NGOs](https://www2.fundsforngos.org/articles-searching-grants-and-donors/8-european-foundations-that-make-grants-to-african-ngos/) | fundsforNGOs |
+| rolling | — | [7 Rural Fieldwork Costs African NGOs Can Easily Miss in a Project Budget](https://www2.fundsforngos.org/articles-searching-grants-and-donors/7-rural-fieldwork-costs-african-ngos-can-easily-miss-in-a-project-budget/) | fundsforNGOs |
+| rolling | — | [7 Documents a Small African NGO Can Prepare Before a Donor Starts Due Diligence](https://www2.fundsforngos.org/articles-searching-grants-and-donors/7-documents-a-small-african-ngo-can-prepare-before-a-donor-starts-due-diligence/) | fundsforNGOs |
+| rolling | — | [Does an Africa-Wide Grant Cover Your Country? 3 Places to Check Before You Apply](https://www2.fundsforngos.org/articles-searching-grants-and-donors/does-an-africa-wide-grant-cover-your-country-3-places-to-check-before-you-apply/) | fundsforNGOs |
+| rolling | — | [4 Ways African NGOs Can Find Funding for an Independent Project Evaluation](https://www2.fundsforngos.org/articles-searching-grants-and-donors/4-ways-african-ngos-can-find-funding-for-an-independent-project-evaluation/) | fundsforNGOs |
+| rolling | — | [5 Questions to Ask Before a University Names Your African NGO as a Research Partner](https://www2.fundsforngos.org/articles-searching-grants-and-donors/5-questions-to-ask-before-a-university-names-your-african-ngo-as-a-research-partner/) | fundsforNGOs |
+| rolling | — | [4 Funding Sources for Migrant-Led Groups Helping Workers Access Services in African Cities](https://www2.fundsforngos.org/articles-searching-grants-and-donors/4-funding-sources-for-migrant-led-groups-helping-workers-access-services-in-african-cities/) | fundsforNGOs |
+| rolling | — | [5 Grants for Recording Oral Histories and Preserving Community Archives in Africa](https://www2.fundsforngos.org/articles-searching-grants-and-donors/5-grants-for-recording-oral-histories-and-preserving-community-archives-in-africa/) | fundsforNGOs |
+| rolling | — | [“International Consultancy Firm Assessment of Existing Financing Mechanisms](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52188) | UNDP notices |

@@ -1,5 +1,5 @@
 # Opportunity screener — open items
-_Updated 2026-11-28 · 608 open of 675 logged_
+_Updated 2026-11-29 · 613 open of 680 logged_
 
 | Deadline | Fit | Title | Source |
 |---|---|---|---|
@@ -611,3 +611,8 @@ _Updated 2026-11-28 · 608 open of 675 logged_
 | rolling | — | [4 Funding Sources for Migrant-Led Groups Helping Workers Access Services in African Cities](https://www2.fundsforngos.org/articles-searching-grants-and-donors/4-funding-sources-for-migrant-led-groups-helping-workers-access-services-in-african-cities/) | fundsforNGOs |
 | rolling | — | [5 Grants for Recording Oral Histories and Preserving Community Archives in Africa](https://www2.fundsforngos.org/articles-searching-grants-and-donors/5-grants-for-recording-oral-histories-and-preserving-community-archives-in-africa/) | fundsforNGOs |
 | rolling | — | [“International Consultancy Firm Assessment of Existing Financing Mechanisms](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52188) | UNDP notices |
+| rolling | — | [5 Foundations Funding NGOs That Work With Women’s Cooperatives in Morocco](https://www2.fundsforngos.org/articles-searching-grants-and-donors/5-foundations-funding-ngos-that-work-with-womens-cooperatives-in-morocco/) | fundsforNGOs |
+| rolling | — | [5 Foundations Funding Technical and Vocational Training in Rwanda](https://www2.fundsforngos.org/articles-searching-grants-and-donors/5-foundations-funding-technical-and-vocational-training-in-rwanda/) | fundsforNGOs |
+| rolling | — | [6 Foundations Supporting Land Rights and Rural Livelihoods in Tanzania](https://www2.fundsforngos.org/articles-searching-grants-and-donors/6-foundations-supporting-land-rights-and-rural-livelihoods-in-tanzania/) | fundsforNGOs |
+| rolling | — | [7 Steps to Build Your African NGO’s 2027 Donor Calendar From Past Funding Rounds](https://www2.fundsforngos.org/articles-searching-grants-and-donors/7-steps-to-build-your-african-ngos-2027-donor-calendar-from-past-funding-rounds/) | fundsforNGOs |
+| rolling | — | [6 Donors That Let African NGOs Start With a Short Concept Note](https://www2.fundsforngos.org/articles-searching-grants-and-donors/6-donors-that-let-african-ngos-start-with-a-short-concept-note/) | fundsforNGOs |

@@ -1,5 +1,5 @@
 # Opportunity screener — open items
-_Updated 2026-11-29 · 613 open of 680 logged_
+_Updated 2026-11-30 · 618 open of 685 logged_
 
 | Deadline | Fit | Title | Source |
 |---|---|---|---|
@@ -616,3 +616,8 @@ _Updated 2026-11-29 · 613 open of 680 logged_
 | rolling | — | [6 Foundations Supporting Land Rights and Rural Livelihoods in Tanzania](https://www2.fundsforngos.org/articles-searching-grants-and-donors/6-foundations-supporting-land-rights-and-rural-livelihoods-in-tanzania/) | fundsforNGOs |
 | rolling | — | [7 Steps to Build Your African NGO’s 2027 Donor Calendar From Past Funding Rounds](https://www2.fundsforngos.org/articles-searching-grants-and-donors/7-steps-to-build-your-african-ngos-2027-donor-calendar-from-past-funding-rounds/) | fundsforNGOs |
 | rolling | — | [6 Donors That Let African NGOs Start With a Short Concept Note](https://www2.fundsforngos.org/articles-searching-grants-and-donors/6-donors-that-let-african-ngos-start-with-a-short-concept-note/) | fundsforNGOs |
+| rolling | — | [Apply for UNESCO-Equatorial Guinea Fellowship Programme (Africa)](https://www2.fundsforngos.org/fellowships/apply-for-unesco-equatorial-guinea-fellowship-programme-africa/) | fundsforNGOs |
+| rolling | — | [Applications Open for Physician Scientist Training Grant](https://www2.fundsforngos.org/fellowships/applications-open-for-physician-scientist-training-grant/) | fundsforNGOs |
+| rolling | — | [Apply Now: Essential Grant Writing Skills Programme (Africa)](https://www2.fundsforngos.org/fellowships/apply-now-essential-grant-writing-skills-programme-africa/) | fundsforNGOs |
+| rolling | — | [Service Provider to Design & Deliver an Entrepreneurship Support Programme (ESP)](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52204) | UNDP notices |
+| rolling | — | [Establishment of a Family and Child Protection Unit (FCPU) Training Laboratory](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52198) | UNDP notices |

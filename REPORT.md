@@ -1,5 +1,5 @@
 # Opportunity screener — open items
-_Updated 2026-11-30 · 618 open of 685 logged_
+_Updated 2026-12-01 · 634 open of 701 logged_
 
 | Deadline | Fit | Title | Source |
 |---|---|---|---|
@@ -9,6 +9,8 @@ _Updated 2026-11-30 · 618 open of 685 logged_
 | 2026-12-31 | 46.2 | [Locally-led development initiatives](https://tinyurl.com/bdhnuzte) | @AfricanNGOs Jun-Jul roundup |
 | 2026-12-31 | — | [SLA BoostHer Program for Young Nigerian Women Entrepreneurs](https://www2.fundsforngos.org/individuals/sla-boosther-program-for-young-nigerian-women-entrepreneurs/) | fundsforNGOs |
 | 2026-12-31 | — | [Jasiri Talent Investor Cohort 9 for Food Systems Entrepreneurs](https://www2.fundsforngos.org/individuals/jasiri-talent-investor-cohort-9-for-food-systems-entrepreneurs/) | fundsforNGOs |
+| 2027-01-15 | — | [Ghent University — Doctoral Scholarships for Candidates from the Global South](https://www.terravivagrants.org/ghent-university-doctoral-scholarships/) | Terra Viva Grants |
+| 2027-03-15 | — | [MasterCard Foundation — Scholarships for Africans at American University of Beirut](https://www.terravivagrants.org/scholarships-american-university-of-beirut/) | Terra Viva Grants |
 | 2027-03-31 | 53.8 | [Pandemic prevention, preparedness & response](https://tinyurl.com/yr9hhy5b) | @AfricanNGOs Jun-Jul roundup |
 | 2027-04-30 | — | [Xiamen University — Scholarships for International Students](https://www.terravivagrants.org/xiamen-university-scholarships-for-international-students/) | Terra Viva Grants |
 | rolling | 55.2 | [TA to strengthen Central Bank of Somalia bank supervision & AML foundations](n/a) | Devex |
@@ -621,3 +623,17 @@ _Updated 2026-11-30 · 618 open of 685 logged_
 | rolling | — | [Apply Now: Essential Grant Writing Skills Programme (Africa)](https://www2.fundsforngos.org/fellowships/apply-now-essential-grant-writing-skills-programme-africa/) | fundsforNGOs |
 | rolling | — | [Service Provider to Design & Deliver an Entrepreneurship Support Programme (ESP)](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52204) | UNDP notices |
 | rolling | — | [Establishment of a Family and Child Protection Unit (FCPU) Training Laboratory](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52198) | UNDP notices |
+| rolling | — | [PARSER ALERT: africanngos changed but 0 items parsed — review manually](https://africanngos.org/2026/12/01/african-ngo-funding-opportunities-december-2026-january-2027/) | africanngos |
+| rolling | — | [ACT Foundation — Grant Cycle 2027](https://www.terravivagrants.org/act-foundation-grant-cycle/) | Terra Viva Grants |
+| rolling | — | [Association of Commonwealth Universities — Queen Elizabeth Commonwealth Scholarships](https://www.terravivagrants.org/queen-elizabeth-commonwealth-scholarships/) | Terra Viva Grants |
+| rolling | — | [Bayer Foundation — Science Fellowships 2027](https://www.terravivagrants.org/bayer-foundation-science-fellowships/) | Terra Viva Grants |
+| rolling | — | [United Nations University — PhD in Sustainability Science 2027](https://www.terravivagrants.org/phd-in-sustainability-science/) | Terra Viva Grants |
+| rolling | — | [Royal Society — Prize for African Scientists](https://www.terravivagrants.org/royal-society-africa-prize/) | Terra Viva Grants |
+| rolling | — | [Seeding Labs — Scientific Equipment for Research and Education](https://www.terravivagrants.org/seeding-labs/) | Terra Viva Grants |
+| rolling | — | [Blue Ocean — Student Entrepreneur Competition](https://www.terravivagrants.org/blue-ocean-competition/) | Terra Viva Grants |
+| rolling | — | [Recruitment of a Consultancy Firm for Development of a National Climate Change V](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52230) | UNDP notices |
+| rolling | — | [Enterprise Capacity Building for Trade – ECoWYERT Botswana (Tiers 3 & 4)](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52235) | UNDP notices |
+| rolling | — | [RFP41-2026:Recruitment of a Consultancy Firm for the Development Zero Waste](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52253) | UNDP notices |
+| rolling | — | [Call for Proposals-Civil Society Organizations (CSOs) or NGOs](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52255) | UNDP notices |
+| rolling | — | [Team Leader of National Consultancy Team for the Survey and Preliminary](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52258) | UNDP notices |
+| rolling | — | [Enterprise Capacity Building for Trade – ECoWYERT Botswana (Tiers 1 & 2)](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52215) | UNDP notices |

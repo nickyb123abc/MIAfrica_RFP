@@ -1,9 +1,8 @@
 # Opportunity screener — open items
-_Updated 2026-12-01 · 634 open of 701 logged_
+_Updated 2026-12-03 · 648 open of 716 logged_
 
 | Deadline | Fit | Title | Source |
 |---|---|---|---|
-| 2026-12-02 | — | [Apply for First FOREST Partnership Joint Call](https://www2.fundsforngos.org/innovation/apply-for-first-forest-partnership-joint-call/) | fundsforNGOs |
 | 2026-12-18 | 69.8 | [GALS methodology development + ToT (300 trainers) — READ programme](https://procurement-notices.undp.org/view_notice.cfm?notice_id=98727) | Impact Funding (Jul) |
 | 2026-12-20 | 57.2 | [NGO capacity support (SEED/THRIVE)](https://onenessrevivalteam.info/grant-application) | @AfricanNGOs Jun-Jul roundup |
 | 2026-12-31 | 46.2 | [Locally-led development initiatives](https://tinyurl.com/bdhnuzte) | @AfricanNGOs Jun-Jul roundup |
@@ -637,3 +636,18 @@ _Updated 2026-12-01 · 634 open of 701 logged_
 | rolling | — | [Call for Proposals-Civil Society Organizations (CSOs) or NGOs](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52255) | UNDP notices |
 | rolling | — | [Team Leader of National Consultancy Team for the Survey and Preliminary](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52258) | UNDP notices |
 | rolling | — | [Enterprise Capacity Building for Trade – ECoWYERT Botswana (Tiers 1 & 2)](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52215) | UNDP notices |
+| rolling | — | [Indo-Swiss Research Framework Explore Grants (Switzerland and India)](https://www2.fundsforngos.org/fellowships/indo-swiss-research-framework-explore-grants-switzerland-and-india/) | fundsforNGOs |
+| rolling | — | [Call for Thematic Projects on Artificial Intelligence](https://www2.fundsforngos.org/fellowships/call-for-thematic-projects-on-artificial-intelligence/) | fundsforNGOs |
+| rolling | — | [Apply Now: Strengthening Freedom of Expression Grant (Albania)](https://www2.fundsforngos.org/fellowships/apply-now-strengthening-freedom-of-expression-grant-albania/) | fundsforNGOs |
+| rolling | — | [Call for Proposals: Institutional Capacity and Business Development Services for At-Risk Youth and V](https://www2.fundsforngos.org/fellowships/call-for-proposals-institutional-capacity-and-business-development-services-for-at-risk-youth-and-vulnerable-groups-kenya/) | fundsforNGOs |
+| rolling | — | [Call for Proposals for Ecology, Democracy and Human Rights Projects](https://www2.fundsforngos.org/fellowships/call-for-proposals-for-ecology-democracy-and-human-rights-projects/) | fundsforNGOs |
+| rolling | — | [Building Readiness for Filovirus Outbreaks: Addressing Critical Research Gaps for the Bundibugyo Ebo](https://www2.fundsforngos.org/fellowships/building-readiness-for-filovirus-outbreaks-addressing-critical-research-gaps-for-the-bundibugyo-ebola-response-south-africa/) | fundsforNGOs |
+| rolling | — | [Future of Health Grant for Digital Health Innovations Startups (Switzerland)](https://www2.fundsforngos.org/fellowships/future-of-health-grant-for-digital-health-innovations-startups-switzerland/) | fundsforNGOs |
+| rolling | — | [Consultancy services to validate two Mitigation Action Design Documents (MADDs)](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52311) | UNDP notices |
+| rolling | — | [Design of the Solar Cooling Project’s M&E/MRV System & Delivery of MRV Training](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52314) | UNDP notices |
+| rolling | — | [RECRUTEMENT D'UN CABINET POUR L'ETUDE TECHNIQUE ET D'IMPACT INTEGREE DES E-TAXIS](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52315) | UNDP notices |
+| rolling | — | [CSOs/CBOs to support the East Nimba Nature Reserve through the conservation of t](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52291) | UNDP notices |
+| rolling | — | [Consultancy Firm to Provide PSF Annual Outcome Survey & Baseline Assessment for](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52300) | UNDP notices |
+| rolling | — | [Small Grant to CSOs/CBOs to implement a Green Edina Project](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52292) | UNDP notices |
+| rolling | — | [Small Grant to CSOs/CBOs to implement a Community Forest Restoration](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52293) | UNDP notices |
+| rolling | — | [Small Grant to CSOs/CBOs to implement a Community Forest Restoration](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52294) | UNDP notices |

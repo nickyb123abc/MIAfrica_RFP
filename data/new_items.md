@@ -1,36 +1,34 @@
-## 16 new opportunity item(s) — 2026-12-01
+## 15 new opportunity item(s) — 2026-12-03
 
-- **PARSER ALERT: africanngos changed but 0 items parsed — review manually** (screener; deadline —) [africanngos](https://africanngos.org/2026/12/01/african-ngo-funding-opportunities-december-2026-january-2027/)
-- **ACT Foundation — Grant Cycle 2027** (; deadline —) [Terra Viva Grants](https://www.terravivagrants.org/act-foundation-grant-cycle/)
-- **Association of Commonwealth Universities — Queen Elizabeth Commonwealth Scholarships** (; deadline —) [Terra Viva Grants](https://www.terravivagrants.org/queen-elizabeth-commonwealth-scholarships/)
-- **Ghent University — Doctoral Scholarships for Candidates from the Global South** (; deadline 15 January 2027) [Terra Viva Grants](https://www.terravivagrants.org/ghent-university-doctoral-scholarships/)
-- **Bayer Foundation — Science Fellowships 2027** (; deadline —) [Terra Viva Grants](https://www.terravivagrants.org/bayer-foundation-science-fellowships/)
-- **United Nations University — PhD in Sustainability Science 2027** (; deadline —) [Terra Viva Grants](https://www.terravivagrants.org/phd-in-sustainability-science/)
-- **Royal Society — Prize for African Scientists** (; deadline —) [Terra Viva Grants](https://www.terravivagrants.org/royal-society-africa-prize/)
-- **Seeding Labs — Scientific Equipment for Research and Education** (; deadline —) [Terra Viva Grants](https://www.terravivagrants.org/seeding-labs/)
-- **Blue Ocean — Student Entrepreneur Competition** (; deadline —) [Terra Viva Grants](https://www.terravivagrants.org/blue-ocean-competition/)
-- **MasterCard Foundation — Scholarships for Africans at American University of Beirut** (; deadline 15 March 2027) [Terra Viva Grants](https://www.terravivagrants.org/scholarships-american-university-of-beirut/)
-- **Recruitment of a Consultancy Firm for Development of a National Climate Change V** (UNDP; deadline —) [UNDP notices](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52230)
-- **Enterprise Capacity Building for Trade – ECoWYERT Botswana (Tiers 3 & 4)** (UNDP; deadline —) [UNDP notices](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52235)
-- **RFP41-2026:Recruitment of a Consultancy Firm for the Development Zero Waste** (UNDP; deadline —) [UNDP notices](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52253)
-- **Call for Proposals-Civil Society Organizations (CSOs) or NGOs** (UNDP; deadline —) [UNDP notices](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52255)
-- **Team Leader of National Consultancy Team for the Survey and Preliminary** (UNDP; deadline —) [UNDP notices](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52258)
-- **Enterprise Capacity Building for Trade – ECoWYERT Botswana (Tiers 1 & 2)** (UNDP; deadline —) [UNDP notices](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52215)
+- **Indo-Swiss Research Framework Explore Grants (Switzerland and India)** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/fellowships/indo-swiss-research-framework-explore-grants-switzerland-and-india/)
+- **Call for Thematic Projects on Artificial Intelligence** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/fellowships/call-for-thematic-projects-on-artificial-intelligence/)
+- **Apply Now: Strengthening Freedom of Expression Grant (Albania)** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/fellowships/apply-now-strengthening-freedom-of-expression-grant-albania/)
+- **Call for Proposals: Institutional Capacity and Business Development Services for At-Risk Youth and Vulnerable Groups (Kenya)** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/fellowships/call-for-proposals-institutional-capacity-and-business-development-services-for-at-risk-youth-and-vulnerable-groups-kenya/)
+- **Call for Proposals for Ecology, Democracy and Human Rights Projects** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/fellowships/call-for-proposals-for-ecology-democracy-and-human-rights-projects/)
+- **Building Readiness for Filovirus Outbreaks: Addressing Critical Research Gaps for the Bundibugyo Ebola Response (South Africa)** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/fellowships/building-readiness-for-filovirus-outbreaks-addressing-critical-research-gaps-for-the-bundibugyo-ebola-response-south-africa/)
+- **Future of Health Grant for Digital Health Innovations Startups (Switzerland)** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/fellowships/future-of-health-grant-for-digital-health-innovations-startups-switzerland/)
+- **Consultancy services to validate two Mitigation Action Design Documents (MADDs)** (UNDP; deadline —) [UNDP notices](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52311)
+- **Design of the Solar Cooling Project’s M&E/MRV System & Delivery of MRV Training** (UNDP; deadline —) [UNDP notices](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52314)
+- **RECRUTEMENT D'UN CABINET POUR L'ETUDE TECHNIQUE ET D'IMPACT INTEGREE DES E-TAXIS** (UNDP; deadline —) [UNDP notices](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52315)
+- **CSOs/CBOs to support the East Nimba Nature Reserve through the conservation of t** (UNDP; deadline —) [UNDP notices](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52291)
+- **Consultancy Firm to Provide PSF Annual Outcome Survey & Baseline Assessment for** (UNDP; deadline —) [UNDP notices](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52300)
+- **Small Grant to CSOs/CBOs to implement a Green Edina Project** (UNDP; deadline —) [UNDP notices](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52292)
+- **Small Grant to CSOs/CBOs to implement a Community Forest Restoration** (UNDP; deadline —) [UNDP notices](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52293)
+- **Small Grant to CSOs/CBOs to implement a Community Forest Restoration** (UNDP; deadline —) [UNDP notices](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52294)
 
 ## Scoring flags — needs human review
-- PARSER ALERT: africanngos changed but 0 items parsed — review manually
-- ACT Foundation — Grant Cycle 2027
-- Association of Commonwealth Universities — Queen Elizabeth Commonwealth Scholarships
-- Ghent University — Doctoral Scholarships for Candidates from the Global South
-- Bayer Foundation — Science Fellowships 2027
-- United Nations University — PhD in Sustainability Science 2027
-- Royal Society — Prize for African Scientists
-- Seeding Labs — Scientific Equipment for Research and Education
-- Blue Ocean — Student Entrepreneur Competition
-- MasterCard Foundation — Scholarships for Africans at American University of Beirut
-- Recruitment of a Consultancy Firm for Development of a National Climate Change V
-- Enterprise Capacity Building for Trade – ECoWYERT Botswana (Tiers 3 & 4)
-- RFP41-2026:Recruitment of a Consultancy Firm for the Development Zero Waste
-- Call for Proposals-Civil Society Organizations (CSOs) or NGOs
-- Team Leader of National Consultancy Team for the Survey and Preliminary
-- Enterprise Capacity Building for Trade – ECoWYERT Botswana (Tiers 1 & 2)
+- Indo-Swiss Research Framework Explore Grants (Switzerland and India)
+- Call for Thematic Projects on Artificial Intelligence
+- Apply Now: Strengthening Freedom of Expression Grant (Albania)
+- Call for Proposals: Institutional Capacity and Business Development Services for At-Risk Youth and Vulnerable Groups (Ke
+- Call for Proposals for Ecology, Democracy and Human Rights Projects
+- Building Readiness for Filovirus Outbreaks: Addressing Critical Research Gaps for the Bundibugyo Ebola Response (South A
+- Future of Health Grant for Digital Health Innovations Startups (Switzerland)
+- Consultancy services to validate two Mitigation Action Design Documents (MADDs)
+- Design of the Solar Cooling Project’s M&E/MRV System & Delivery of MRV Training
+- RECRUTEMENT D'UN CABINET POUR L'ETUDE TECHNIQUE ET D'IMPACT INTEGREE DES E-TAXIS
+- CSOs/CBOs to support the East Nimba Nature Reserve through the conservation of t
+- Consultancy Firm to Provide PSF Annual Outcome Survey & Baseline Assessment for
+- Small Grant to CSOs/CBOs to implement a Green Edina Project
+- Small Grant to CSOs/CBOs to implement a Community Forest Restoration
+- Small Grant to CSOs/CBOs to implement a Community Forest Restoration

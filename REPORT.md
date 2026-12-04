@@ -1,5 +1,5 @@
 # Opportunity screener — open items
-_Updated 2026-12-03 · 648 open of 716 logged_
+_Updated 2026-12-04 · 651 open of 719 logged_
 
 | Deadline | Fit | Title | Source |
 |---|---|---|---|
@@ -651,3 +651,6 @@ _Updated 2026-12-03 · 648 open of 716 logged_
 | rolling | — | [Small Grant to CSOs/CBOs to implement a Green Edina Project](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52292) | UNDP notices |
 | rolling | — | [Small Grant to CSOs/CBOs to implement a Community Forest Restoration](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52293) | UNDP notices |
 | rolling | — | [Small Grant to CSOs/CBOs to implement a Community Forest Restoration](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52294) | UNDP notices |
+| rolling | — | [Applications Open for Swift Response Grant for Women- and Girl-Led Organisations (Zambia)](https://www2.fundsforngos.org/fellowships/applications-open-for-swift-response-grant-for-women-and-girl-led-organisations-zambia/) | fundsforNGOs |
+| rolling | — | [Call for Applications: The Aranyani Earth Grant (India)](https://www2.fundsforngos.org/fellowships/call-for-applications-the-aranyani-earth-grant-india/) | fundsforNGOs |
+| rolling | — | [Consultancy to Establish Resource Center for Budget and Public Financial Mgnt](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52354) | UNDP notices |

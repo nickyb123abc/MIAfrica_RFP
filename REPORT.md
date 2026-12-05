@@ -1,5 +1,5 @@
 # Opportunity screener — open items
-_Updated 2026-12-04 · 651 open of 719 logged_
+_Updated 2026-12-05 · 662 open of 730 logged_
 
 | Deadline | Fit | Title | Source |
 |---|---|---|---|
@@ -654,3 +654,14 @@ _Updated 2026-12-04 · 651 open of 719 logged_
 | rolling | — | [Applications Open for Swift Response Grant for Women- and Girl-Led Organisations (Zambia)](https://www2.fundsforngos.org/fellowships/applications-open-for-swift-response-grant-for-women-and-girl-led-organisations-zambia/) | fundsforNGOs |
 | rolling | — | [Call for Applications: The Aranyani Earth Grant (India)](https://www2.fundsforngos.org/fellowships/call-for-applications-the-aranyani-earth-grant-india/) | fundsforNGOs |
 | rolling | — | [Consultancy to Establish Resource Center for Budget and Public Financial Mgnt](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52354) | UNDP notices |
+| rolling | — | [Women and Girls](https://tinyurl.com/rpdjaw2p) | africanngos.org |
+| rolling | — | [Call for Proposals: Strengthening Civil Society Engagement, Advocacy and Women’s Rights Movement Bui](https://www2.fundsforngos.org/fellowships/call-for-proposals-strengthening-civil-society-engagement-advocacy-and-womens-rights-movement-building-under-siarp-2-0/) | fundsforNGOs |
+| rolling | — | [Call for Applications: Mini Grants for Disability Rights Advocacy (Uganda)](https://www2.fundsforngos.org/fellowships/call-for-applications-mini-grants-for-disability-rights-advocacy-uganda/) | fundsforNGOs |
+| rolling | — | [Small Grant for Community Forest Restoration and Sustainable Livelihoods in Liberia](https://www2.fundsforngos.org/fellowships/small-grant-for-community-forest-restoration-and-sustainable-livelihoods-in-liberia/) | fundsforNGOs |
+| rolling | — | [Apply Now: Small Grant to CSOs/CBOs to implement a Green Edina Project (Liberia)](https://www2.fundsforngos.org/fellowships/apply-now-small-grant-to-csos-cbos-to-implement-a-green-edina-project-liberia/) | fundsforNGOs |
+| rolling | — | [CFAs: Small Grant to CSOs/CBOs for Community Forest Restoration and Sustainable Livelihoods (Liberia](https://www2.fundsforngos.org/fellowships/cfas-small-grant-to-csos-cbos-for-community-forest-restoration-and-sustainable-livelihoods-liberia/) | fundsforNGOs |
+| rolling | — | [Call for Proposals: Ecosystem-Based Adaptation and Resilient Rural Livelihoods Project (Liberia)](https://www2.fundsforngos.org/fellowships/call-for-proposals-ecosystem-based-adaptation-and-resilient-rural-livelihoods-project-liberia/) | fundsforNGOs |
+| rolling | — | [CFAs: Enterprise Capacity Building for Trade – ECoWYERT Tiers 1 and 2 (Botswana)](https://www2.fundsforngos.org/fellowships/cfas-enterprise-capacity-building-for-trade-ecowyert-tiers-1-and-2-botswana/) | fundsforNGOs |
+| rolling | — | [RFPs: Enterprise Capacity Building for Trade – ECoWYERT – Tiers 3 and 4 (Botswana)](https://www2.fundsforngos.org/fellowships/rfps-enterprise-capacity-building-for-trade-ecowyert-tiers-3-and-4-botswana/) | fundsforNGOs |
+| rolling | — | [Consultancy-Investment Readiness, Project Packaging, and Investment Facilitation](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52370) | UNDP notices |
+| rolling | — | [Gender-Responsive ABS Training Programme – Botswana](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52371) | UNDP notices |

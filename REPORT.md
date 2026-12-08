@@ -1,5 +1,5 @@
 # Opportunity screener — open items
-_Updated 2026-12-07 · 664 open of 732 logged_
+_Updated 2026-12-08 · 667 open of 735 logged_
 
 | Deadline | Fit | Title | Source |
 |---|---|---|---|
@@ -667,3 +667,6 @@ _Updated 2026-12-07 · 664 open of 732 logged_
 | rolling | — | [Gender-Responsive ABS Training Programme – Botswana](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52371) | UNDP notices |
 | rolling | — | [Open Call: Global Undergraduate Exchange Program (Papua New Guinea)](https://www2.fundsforngos.org/fellowships/open-call-global-undergraduate-exchange-program-papua-new-guinea/) | fundsforNGOs |
 | rolling | — | [Apply Now for Minority Co-Production Grants](https://www2.fundsforngos.org/fellowships/apply-now-for-minority-co-production-grants/) | fundsforNGOs |
+| rolling | — | [CFPs: Know India Programme (Angola)](https://www2.fundsforngos.org/fellowships/cfps-know-india-programme-angola/) | fundsforNGOs |
+| rolling | — | [Cabinet pour appuyer la diversification des approvisionnements et la résilience](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52419) | UNDP notices |
+| rolling | — | [Firm to support Voices of Impact and Knowledge Sharing Stakeholder Engagement](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52441) | UNDP notices |

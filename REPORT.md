@@ -1,5 +1,5 @@
 # Opportunity screener — open items
-_Updated 2026-12-08 · 667 open of 735 logged_
+_Updated 2026-12-09 · 668 open of 736 logged_
 
 | Deadline | Fit | Title | Source |
 |---|---|---|---|
@@ -670,3 +670,4 @@ _Updated 2026-12-08 · 667 open of 735 logged_
 | rolling | — | [CFPs: Know India Programme (Angola)](https://www2.fundsforngos.org/fellowships/cfps-know-india-programme-angola/) | fundsforNGOs |
 | rolling | — | [Cabinet pour appuyer la diversification des approvisionnements et la résilience](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52419) | UNDP notices |
 | rolling | — | [Firm to support Voices of Impact and Knowledge Sharing Stakeholder Engagement](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52441) | UNDP notices |
+| rolling | — | [Firm to design, develop & pilot of a Digital Grievance platform](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52493) | UNDP notices |

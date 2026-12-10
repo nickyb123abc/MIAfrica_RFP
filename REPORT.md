@@ -1,5 +1,5 @@
 # Opportunity screener — open items
-_Updated 2026-12-09 · 668 open of 736 logged_
+_Updated 2026-12-10 · 682 open of 750 logged_
 
 | Deadline | Fit | Title | Source |
 |---|---|---|---|
@@ -671,3 +671,17 @@ _Updated 2026-12-09 · 668 open of 736 logged_
 | rolling | — | [Cabinet pour appuyer la diversification des approvisionnements et la résilience](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52419) | UNDP notices |
 | rolling | — | [Firm to support Voices of Impact and Knowledge Sharing Stakeholder Engagement](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52441) | UNDP notices |
 | rolling | — | [Firm to design, develop & pilot of a Digital Grievance platform](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52493) | UNDP notices |
+| rolling | — | [PARSER ALERT: impactfunding changed but 0 items parsed — review manually](https://impactfunding.substack.com/p/december-funding-roundup-200-new) | impactfunding |
+| rolling | — | [Canada Fund for Local Initiatives — Community Projects in the Solomon Islands](https://www.terravivagrants.org/community-projects-in-the-solomon-islands/) | Terra Viva Grants |
+| rolling | — | [Canada Fund for Local Initiatives — Community Projects in Papua New Guinea](https://www.terravivagrants.org/community-projects-in-papua-new-guinea/) | Terra Viva Grants |
+| rolling | — | [Canada Fund for Local Initiatives — Community Projects in Vanuatu](https://www.terravivagrants.org/community-projects-in-vanuatu/) | Terra Viva Grants |
+| rolling | — | [Canada Fund for Local Initiatives — Community Projects in the Maldives and Sri Lanka](https://www.terravivagrants.org/cfli-maldives/) | Terra Viva Grants |
+| rolling | — | [Elevate Africa — Fellowship](https://www.terravivagrants.org/elevate-africa-fellowship/) | Terra Viva Grants |
+| rolling | — | [The Earth Foundation — Earth Prize Schools Competition](https://www.terravivagrants.org/earth-prize-schools-competition/) | Terra Viva Grants |
+| rolling | — | [Prince Claus Fund — Support for Emerging Artists](https://www.terravivagrants.org/support-for-emerging-artists/) | Terra Viva Grants |
+| rolling | — | [Harry Frank Guggenheim Foundation — African Fellow Awards for PhD Researchers on Violence and Confli](https://www.terravivagrants.org/african-fellow-awards-for-phd-researchers/) | Terra Viva Grants |
+| rolling | — | [ETH Zurich — Faculty Exchange Grants](https://www.terravivagrants.org/eth-zurich-faculty-exchange-grants/) | Terra Viva Grants |
+| rolling | — | [ETH Zurich — Doctoral Mentorship Program](https://www.terravivagrants.org/eth-zurich-doctoral-mentorship-program/) | Terra Viva Grants |
+| rolling | — | [Specialized Investigations Trainer – Oversight Institutions.](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52516) | UNDP notices |
+| rolling | — | [RFP for Perception-Based Impact Assessment of Stabilization & Recovery Project](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52528) | UNDP notices |
+| rolling | — | [Training & Capacity Building in Fashion Industry TVET & Fashion-Tech 4 Youth Emp](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52511) | UNDP notices |

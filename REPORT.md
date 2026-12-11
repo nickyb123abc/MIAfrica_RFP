@@ -1,5 +1,5 @@
 # Opportunity screener — open items
-_Updated 2026-12-10 · 682 open of 750 logged_
+_Updated 2026-12-11 · 689 open of 757 logged_
 
 | Deadline | Fit | Title | Source |
 |---|---|---|---|
@@ -685,3 +685,10 @@ _Updated 2026-12-10 · 682 open of 750 logged_
 | rolling | — | [Specialized Investigations Trainer – Oversight Institutions.](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52516) | UNDP notices |
 | rolling | — | [RFP for Perception-Based Impact Assessment of Stabilization & Recovery Project](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52528) | UNDP notices |
 | rolling | — | [Training & Capacity Building in Fashion Industry TVET & Fashion-Tech 4 Youth Emp](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52511) | UNDP notices |
+| rolling | — | [Request for Proposals: Entrepreneurship and Skills Referral Portal in Malawi](https://www2.fundsforngos.org/fellowships/request-for-proposals-entrepreneurship-and-skills-referral-portal-in-malawi/) | fundsforNGOs |
+| rolling | — | [Call for Applications: Annual Program Statement Grant (Tunisia)](https://www2.fundsforngos.org/fellowships/call-for-applications-annual-program-statement-grant-tunisia/) | fundsforNGOs |
+| rolling | — | [NOFO: Cultural Cooperation between the Netherlands and South Africa Project](https://www2.fundsforngos.org/fellowships/nofo-cultural-cooperation-between-the-netherlands-and-south-africa-project/) | fundsforNGOs |
+| rolling | — | [Open Call: Climate-Resilient Agriculture and Genomics Research (Ghana)](https://www2.fundsforngos.org/fellowships/open-call-climate-resilient-agriculture-and-genomics-research-ghana/) | fundsforNGOs |
+| rolling | — | [Open Call: European and International Governance Programme 2027–2028 (South Africa)](https://www2.fundsforngos.org/individuals/open-call-european-and-international-governance-programme-2027-2028-south-africa/) | fundsforNGOs |
+| rolling | — | [Consultancy Firm to Design and Supervise the Remodelling of UNDP Office Spaces](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52553) | UNDP notices |
+| rolling | — | [Consultancy to Conduct a Gender Desk Review of the UNDP Guinea-Bissau Country](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52554) | UNDP notices |

@@ -1,5 +1,5 @@
 # Opportunity screener — open items
-_Updated 2026-12-11 · 689 open of 757 logged_
+_Updated 2026-12-12 · 689 open of 757 logged_
 
 | Deadline | Fit | Title | Source |
 |---|---|---|---|

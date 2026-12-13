@@ -1,5 +1,5 @@
 # Opportunity screener — open items
-_Updated 2026-12-12 · 689 open of 757 logged_
+_Updated 2026-12-13 · 690 open of 758 logged_
 
 | Deadline | Fit | Title | Source |
 |---|---|---|---|
@@ -692,3 +692,4 @@ _Updated 2026-12-12 · 689 open of 757 logged_
 | rolling | — | [Open Call: European and International Governance Programme 2027–2028 (South Africa)](https://www2.fundsforngos.org/individuals/open-call-european-and-international-governance-programme-2027-2028-south-africa/) | fundsforNGOs |
 | rolling | — | [Consultancy Firm to Design and Supervise the Remodelling of UNDP Office Spaces](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52553) | UNDP notices |
 | rolling | — | [Consultancy to Conduct a Gender Desk Review of the UNDP Guinea-Bissau Country](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52554) | UNDP notices |
+| rolling | — | [Service provider to deliver Market-Led Vocational Training & Skills in Jonglei](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52582) | UNDP notices |

@@ -1,5 +1,5 @@
 # Opportunity screener — open items
-_Updated 2026-12-13 · 690 open of 758 logged_
+_Updated 2026-12-14 · 692 open of 760 logged_
 
 | Deadline | Fit | Title | Source |
 |---|---|---|---|
@@ -693,3 +693,5 @@ _Updated 2026-12-13 · 690 open of 758 logged_
 | rolling | — | [Consultancy Firm to Design and Supervise the Remodelling of UNDP Office Spaces](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52553) | UNDP notices |
 | rolling | — | [Consultancy to Conduct a Gender Desk Review of the UNDP Guinea-Bissau Country](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52554) | UNDP notices |
 | rolling | — | [Service provider to deliver Market-Led Vocational Training & Skills in Jonglei](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52582) | UNDP notices |
+| rolling | — | [CFAs: Securing Gains and Securing Rights by Advancing Women’s Participation in Governance, Peace and](https://www2.fundsforngos.org/fellowships/cfas-securing-gains-and-securing-rights-by-advancing-womens-participation-in-governance-peace-and-security-zimbabwe/) | fundsforNGOs |
+| rolling | — | [RFP42-2026 :: Recrutement d’un bureau d’études (ou groupement de BE) national et](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52601) | UNDP notices |

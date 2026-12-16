@@ -1,5 +1,5 @@
 # Opportunity screener — open items
-_Updated 2026-12-14 · 692 open of 760 logged_
+_Updated 2026-12-16 · 697 open of 765 logged_
 
 | Deadline | Fit | Title | Source |
 |---|---|---|---|
@@ -695,3 +695,8 @@ _Updated 2026-12-14 · 692 open of 760 logged_
 | rolling | — | [Service provider to deliver Market-Led Vocational Training & Skills in Jonglei](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52582) | UNDP notices |
 | rolling | — | [CFAs: Securing Gains and Securing Rights by Advancing Women’s Participation in Governance, Peace and](https://www2.fundsforngos.org/fellowships/cfas-securing-gains-and-securing-rights-by-advancing-womens-participation-in-governance-peace-and-security-zimbabwe/) | fundsforNGOs |
 | rolling | — | [RFP42-2026 :: Recrutement d’un bureau d’études (ou groupement de BE) national et](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52601) | UNDP notices |
+| rolling | — | [CFPs: MARM Partnership Grants for Mathematics Collaboration](https://www2.fundsforngos.org/fellowships/cfps-marm-partnership-grants-for-mathematics-collaboration/) | fundsforNGOs |
+| rolling | — | [Call for Proposals: Master’s and PhD Scholarships in Public Health](https://www2.fundsforngos.org/fellowships/call-for-proposals-masters-and-phd-scholarships-in-public-health/) | fundsforNGOs |
+| rolling | — | [Consultancy Firm for The Provision of Cafeteria Services to the United Nations i](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52612) | UNDP notices |
+| rolling | — | [RFP-023/26: Recruitment of a Curriculum Developer: SLCS Innovation & Skills Dev.](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52631) | UNDP notices |
+| rolling | — | [Firm to support Joint Events, coordination for High-Level Expert Advocacy](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52632) | UNDP notices |

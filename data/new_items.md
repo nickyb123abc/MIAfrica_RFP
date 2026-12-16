@@ -1,8 +1,14 @@
-## 2 new opportunity item(s) — 2026-12-14
+## 5 new opportunity item(s) — 2026-12-16
 
-- **CFAs: Securing Gains and Securing Rights by Advancing Women’s Participation in Governance, Peace and Security (Zimbabwe)** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/fellowships/cfas-securing-gains-and-securing-rights-by-advancing-womens-participation-in-governance-peace-and-security-zimbabwe/)
-- **RFP42-2026 :: Recrutement d’un bureau d’études (ou groupement de BE) national et** (UNDP; deadline —) [UNDP notices](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52601)
+- **CFPs: MARM Partnership Grants for Mathematics Collaboration** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/fellowships/cfps-marm-partnership-grants-for-mathematics-collaboration/)
+- **Call for Proposals: Master’s and PhD Scholarships in Public Health** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/fellowships/call-for-proposals-masters-and-phd-scholarships-in-public-health/)
+- **Consultancy Firm for The Provision of Cafeteria Services to the United Nations i** (UNDP; deadline —) [UNDP notices](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52612)
+- **RFP-023/26: Recruitment of a Curriculum Developer: SLCS Innovation & Skills Dev.** (UNDP; deadline —) [UNDP notices](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52631)
+- **Firm to support Joint Events, coordination for High-Level Expert Advocacy** (UNDP; deadline —) [UNDP notices](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52632)
 
 ## Scoring flags — needs human review
-- CFAs: Securing Gains and Securing Rights by Advancing Women’s Participation in Governance, Peace and Security (Zimbabwe)
-- RFP42-2026 :: Recrutement d’un bureau d’études (ou groupement de BE) national et
+- CFPs: MARM Partnership Grants for Mathematics Collaboration
+- Call for Proposals: Master’s and PhD Scholarships in Public Health
+- Consultancy Firm for The Provision of Cafeteria Services to the United Nations i
+- RFP-023/26: Recruitment of a Curriculum Developer: SLCS Innovation & Skills Dev.
+- Firm to support Joint Events, coordination for High-Level Expert Advocacy

@@ -1,5 +1,5 @@
 # Opportunity screener — open items
-_Updated 2026-12-16 · 697 open of 765 logged_
+_Updated 2026-12-16 · 701 open of 769 logged_
 
 | Deadline | Fit | Title | Source |
 |---|---|---|---|
@@ -700,3 +700,7 @@ _Updated 2026-12-16 · 697 open of 765 logged_
 | rolling | — | [Consultancy Firm for The Provision of Cafeteria Services to the United Nations i](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52612) | UNDP notices |
 | rolling | — | [RFP-023/26: Recruitment of a Curriculum Developer: SLCS Innovation & Skills Dev.](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52631) | UNDP notices |
 | rolling | — | [Firm to support Joint Events, coordination for High-Level Expert Advocacy](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52632) | UNDP notices |
+| rolling | — | [Call for Proposals: WACA ResIP 2 Funding for Research Institutions](https://www2.fundsforngos.org/fellowships/call-for-proposals-waca-resip-2-funding-for-research-institutions/) | fundsforNGOs |
+| rolling | — | [Open Call: HERI Africa Early Career Researchers Programme (Kenya)](https://www2.fundsforngos.org/fellowships/open-call-heri-africa-early-career-researchers-programme-kenya/) | fundsforNGOs |
+| rolling | — | [Entries Open: Climate Action Microgrants for Community Projects (UK)](https://www2.fundsforngos.org/fellowships/entries-open-climate-action-microgrants-for-community-projects-uk/) | fundsforNGOs |
+| rolling | — | [RFP43-2026 :Audit du câblage informatique du ministère de la Justice](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52652) | UNDP notices |

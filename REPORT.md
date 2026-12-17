@@ -1,5 +1,5 @@
 # Opportunity screener — open items
-_Updated 2026-12-16 · 701 open of 769 logged_
+_Updated 2026-12-17 · 705 open of 773 logged_
 
 | Deadline | Fit | Title | Source |
 |---|---|---|---|
@@ -704,3 +704,7 @@ _Updated 2026-12-16 · 701 open of 769 logged_
 | rolling | — | [Open Call: HERI Africa Early Career Researchers Programme (Kenya)](https://www2.fundsforngos.org/fellowships/open-call-heri-africa-early-career-researchers-programme-kenya/) | fundsforNGOs |
 | rolling | — | [Entries Open: Climate Action Microgrants for Community Projects (UK)](https://www2.fundsforngos.org/fellowships/entries-open-climate-action-microgrants-for-community-projects-uk/) | fundsforNGOs |
 | rolling | — | [RFP43-2026 :Audit du câblage informatique du ministère de la Justice](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52652) | UNDP notices |
+| rolling | — | [Applications Invited for Thriving Girls Fellowship](https://www2.fundsforngos.org/fellowships/applications-invited-for-thriving-girls-fellowship/) | fundsforNGOs |
+| rolling | — | [Applications Open for Sprinng Writing Fellowship for African Writers](https://www2.fundsforngos.org/fellowships/applications-open-for-sprinng-writing-fellowship-for-african-writers/) | fundsforNGOs |
+| rolling | — | [Environmental Research Grants Program (Australia)](https://www2.fundsforngos.org/fellowships/environmental-research-grants-program-australia/) | fundsforNGOs |
+| rolling | — | [RFP-024/26: Develop the Informal Economy Video in Sierra Leone.](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52662) | UNDP notices |

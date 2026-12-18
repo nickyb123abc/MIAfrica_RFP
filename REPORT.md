@@ -1,5 +1,5 @@
 # Opportunity screener — open items
-_Updated 2026-12-17 · 705 open of 773 logged_
+_Updated 2026-12-18 · 707 open of 775 logged_
 
 | Deadline | Fit | Title | Source |
 |---|---|---|---|
@@ -708,3 +708,5 @@ _Updated 2026-12-17 · 705 open of 773 logged_
 | rolling | — | [Applications Open for Sprinng Writing Fellowship for African Writers](https://www2.fundsforngos.org/fellowships/applications-open-for-sprinng-writing-fellowship-for-african-writers/) | fundsforNGOs |
 | rolling | — | [Environmental Research Grants Program (Australia)](https://www2.fundsforngos.org/fellowships/environmental-research-grants-program-australia/) | fundsforNGOs |
 | rolling | — | [RFP-024/26: Develop the Informal Economy Video in Sierra Leone.](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52662) | UNDP notices |
+| rolling | — | [Entries Open: International Bursary for Film and TV Postgraduate Studies (South Africa)](https://www2.fundsforngos.org/fellowships/entries-open-international-bursary-for-film-and-tv-postgraduate-studies-south-africa/) | fundsforNGOs |
+| rolling | — | [Submissions Open for Advanced and Translational Training Fellowship](https://www2.fundsforngos.org/fellowships/submissions-open-for-advanced-and-translational-training-fellowship/) | fundsforNGOs |

@@ -1,9 +1,8 @@
 # Opportunity screener — open items
-_Updated 2026-12-18 · 707 open of 775 logged_
+_Updated 2026-12-19 · 706 open of 775 logged_
 
 | Deadline | Fit | Title | Source |
 |---|---|---|---|
-| 2026-12-18 | 69.8 | [GALS methodology development + ToT (300 trainers) — READ programme](https://procurement-notices.undp.org/view_notice.cfm?notice_id=98727) | Impact Funding (Jul) |
 | 2026-12-20 | 57.2 | [NGO capacity support (SEED/THRIVE)](https://onenessrevivalteam.info/grant-application) | @AfricanNGOs Jun-Jul roundup |
 | 2026-12-31 | 46.2 | [Locally-led development initiatives](https://tinyurl.com/bdhnuzte) | @AfricanNGOs Jun-Jul roundup |
 | 2026-12-31 | — | [SLA BoostHer Program for Young Nigerian Women Entrepreneurs](https://www2.fundsforngos.org/individuals/sla-boosther-program-for-young-nigerian-women-entrepreneurs/) | fundsforNGOs |

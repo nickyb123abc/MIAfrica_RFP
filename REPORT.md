@@ -1,5 +1,5 @@
 # Opportunity screener — open items
-_Updated 2026-12-19 · 706 open of 775 logged_
+_Updated 2026-12-20 · 709 open of 778 logged_
 
 | Deadline | Fit | Title | Source |
 |---|---|---|---|
@@ -709,3 +709,6 @@ _Updated 2026-12-19 · 706 open of 775 logged_
 | rolling | — | [RFP-024/26: Develop the Informal Economy Video in Sierra Leone.](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52662) | UNDP notices |
 | rolling | — | [Entries Open: International Bursary for Film and TV Postgraduate Studies (South Africa)](https://www2.fundsforngos.org/fellowships/entries-open-international-bursary-for-film-and-tv-postgraduate-studies-south-africa/) | fundsforNGOs |
 | rolling | — | [Submissions Open for Advanced and Translational Training Fellowship](https://www2.fundsforngos.org/fellowships/submissions-open-for-advanced-and-translational-training-fellowship/) | fundsforNGOs |
+| rolling | — | [Entries Open: International Bursary for Film and TV Postgraduate Studies (South Africa)](https://www.fundsforngos.org/how-to-apply/entries-open-international-bursary-for-film-and-tv-postgraduate-studies-south-africa/) | fundsforNGOs |
+| rolling | — | [Applications Invited for Thriving Girls Fellowship](https://www.fundsforngos.org/how-to-apply/applications-invited-for-thriving-girls-fellowship/) | fundsforNGOs |
+| rolling | — | [CFAs: Securing Gains and Securing Rights by Advancing Women’s Participation in Governance, Peace and](https://www.fundsforngos.org/how-to-apply/cfas-securing-gains-and-securing-rights-by-advancing-womens-participation-in-governance-peace-and-security-zimbabwe/) | fundsforNGOs |

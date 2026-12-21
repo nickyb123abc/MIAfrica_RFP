@@ -1,9 +1,8 @@
 # Opportunity screener — open items
-_Updated 2026-12-20 · 709 open of 778 logged_
+_Updated 2026-12-21 · 717 open of 787 logged_
 
 | Deadline | Fit | Title | Source |
 |---|---|---|---|
-| 2026-12-20 | 57.2 | [NGO capacity support (SEED/THRIVE)](https://onenessrevivalteam.info/grant-application) | @AfricanNGOs Jun-Jul roundup |
 | 2026-12-31 | 46.2 | [Locally-led development initiatives](https://tinyurl.com/bdhnuzte) | @AfricanNGOs Jun-Jul roundup |
 | 2026-12-31 | — | [SLA BoostHer Program for Young Nigerian Women Entrepreneurs](https://www2.fundsforngos.org/individuals/sla-boosther-program-for-young-nigerian-women-entrepreneurs/) | fundsforNGOs |
 | 2026-12-31 | — | [Jasiri Talent Investor Cohort 9 for Food Systems Entrepreneurs](https://www2.fundsforngos.org/individuals/jasiri-talent-investor-cohort-9-for-food-systems-entrepreneurs/) | fundsforNGOs |
@@ -712,3 +711,12 @@ _Updated 2026-12-20 · 709 open of 778 logged_
 | rolling | — | [Entries Open: International Bursary for Film and TV Postgraduate Studies (South Africa)](https://www.fundsforngos.org/how-to-apply/entries-open-international-bursary-for-film-and-tv-postgraduate-studies-south-africa/) | fundsforNGOs |
 | rolling | — | [Applications Invited for Thriving Girls Fellowship](https://www.fundsforngos.org/how-to-apply/applications-invited-for-thriving-girls-fellowship/) | fundsforNGOs |
 | rolling | — | [CFAs: Securing Gains and Securing Rights by Advancing Women’s Participation in Governance, Peace and](https://www.fundsforngos.org/how-to-apply/cfas-securing-gains-and-securing-rights-by-advancing-womens-participation-in-governance-peace-and-security-zimbabwe/) | fundsforNGOs |
+| rolling | — | [Call for Applications: Civil Society Funding Opportunity 2027-2029](https://www2.fundsforngos.org/fellowships/call-for-applications-civil-society-funding-opportunity-2027-2029/) | fundsforNGOs |
+| rolling | — | [Open call for Application – Jewish Netherlands](https://www2.fundsforngos.org/community-development-2/open-call-for-application-jewish-netherlands/) | fundsforNGOs |
+| rolling | — | [Applications Open for Sustainable Tourism Product Accelerator in Uganda](https://www2.fundsforngos.org/fellowships/applications-open-for-sustainable-tourism-product-accelerator-in-uganda/) | fundsforNGOs |
+| rolling | — | [Call for Proposals: Strengthening Civil Society, Inclusive Dialogue and Women’s Participation in Pea](https://www2.fundsforngos.org/fellowships/call-for-proposals-strengthening-civil-society-inclusive-dialogue-and-womens-participation-in-peacebuilding-kyrgyzstan/) | fundsforNGOs |
+| rolling | — | [Call for Proposals: Research Grants on University Ecosystems](https://www2.fundsforngos.org/fellowships/call-for-proposals-research-grants-on-university-ecosystems/) | fundsforNGOs |
+| rolling | — | [Submissions Open for Innovation Transfer Grants in Sustainable Food Systems](https://www2.fundsforngos.org/fellowships/submissions-open-for-innovation-transfer-grants-in-sustainable-food-systems/) | fundsforNGOs |
+| rolling | — | [READVERTiSEMENT Consultancy Firm Assessment of Existing Financing Mechanisms](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52719) | UNDP notices |
+| rolling | — | [Consultancy Firm to Design and Supervise the Remodelling of UNDP Office Spaces](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52725) | UNDP notices |
+| rolling | — | [National Evaluation Specialist – Strategic Mid-Term Evaluation of the Dowlad-Kaa](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52726) | UNDP notices |

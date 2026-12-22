@@ -1,5 +1,5 @@
 # Opportunity screener — open items
-_Updated 2026-12-21 · 717 open of 787 logged_
+_Updated 2026-12-22 · 729 open of 799 logged_
 
 | Deadline | Fit | Title | Source |
 |---|---|---|---|
@@ -720,3 +720,15 @@ _Updated 2026-12-21 · 717 open of 787 logged_
 | rolling | — | [READVERTiSEMENT Consultancy Firm Assessment of Existing Financing Mechanisms](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52719) | UNDP notices |
 | rolling | — | [Consultancy Firm to Design and Supervise the Remodelling of UNDP Office Spaces](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52725) | UNDP notices |
 | rolling | — | [National Evaluation Specialist – Strategic Mid-Term Evaluation of the Dowlad-Kaa](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52726) | UNDP notices |
+| rolling | — | [Sustainable Ocean Alliance — Ocean Leaders Fellowship](https://www.terravivagrants.org/ocean-leaders-fellowship/) | Terra Viva Grants |
+| rolling | — | [Cassava Technologies and AISCA — Africa AiPreneur Prize 2027](https://www.terravivagrants.org/africa-aipreneur-prize/) | Terra Viva Grants |
+| rolling | — | [Gadfly Project — Software for Environmental Protection and Climate Change Mitigation](https://www.terravivagrants.org/gadfly-project/) | Terra Viva Grants |
+| rolling | — | [JSPS-UNU — Postdoctoral Fellowship Program in Sustainability Research](https://www.terravivagrants.org/unu-ias-postdoctoral-fellowship/) | Terra Viva Grants |
+| rolling | — | [Institut für Auslandsbeziehungen — Networking Civil Societies](https://www.terravivagrants.org/ccp-synergy/) | Terra Viva Grants |
+| rolling | — | [King Baudouin Foundation — Africa Prize 2027-2028](https://www.terravivagrants.org/kbf-africa-prize/) | Terra Viva Grants |
+| rolling | — | [Water Air Food Awards — Awards for Water, Air and Food Initiatives](https://www.terravivagrants.org/humanitarian-water-air-food-awards/) | Terra Viva Grants |
+| rolling | — | [Eisenhower Fellowships — Global Fellowship Program](https://www.terravivagrants.org/eisenhower-fellowships/) | Terra Viva Grants |
+| rolling | — | [World Habitat — World Habitat Awards 2027](https://www.terravivagrants.org/world-habitat-awards/) | Terra Viva Grants |
+| rolling | — | [Open Call: Grant Assistance for Grass-roots Human Security Projects](https://www2.fundsforngos.org/fellowships/open-call-grant-assistance-for-grass-roots-human-security-projects/) | fundsforNGOs |
+| rolling | — | [Submit Applications for Steve Biko and Black Consciousness Movement (South Africa)](https://www2.fundsforngos.org/fellowships/submit-applications-for-steve-biko-and-black-consciousness-movement-south-africa/) | fundsforNGOs |
+| rolling | — | [GIZ Uganda: Invitation to Tender for Supply and Delivery of Mining Training Equipment](https://www.giz.de/en/invitation-tender-supply-and-delivery-mining-training-equipment) | GIZ tenders |

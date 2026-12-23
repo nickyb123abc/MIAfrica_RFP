@@ -1,28 +1,30 @@
-## 12 new opportunity item(s) — 2026-12-22
+## 13 new opportunity item(s) — 2026-12-23
 
-- **Sustainable Ocean Alliance — Ocean Leaders Fellowship** (; deadline —) [Terra Viva Grants](https://www.terravivagrants.org/ocean-leaders-fellowship/)
-- **Cassava Technologies and AISCA — Africa AiPreneur Prize 2027** (; deadline —) [Terra Viva Grants](https://www.terravivagrants.org/africa-aipreneur-prize/)
-- **Gadfly Project — Software for Environmental Protection and Climate Change Mitigation** (; deadline —) [Terra Viva Grants](https://www.terravivagrants.org/gadfly-project/)
-- **JSPS-UNU — Postdoctoral Fellowship Program in Sustainability Research** (; deadline —) [Terra Viva Grants](https://www.terravivagrants.org/unu-ias-postdoctoral-fellowship/)
-- **Institut für Auslandsbeziehungen — Networking Civil Societies** (; deadline —) [Terra Viva Grants](https://www.terravivagrants.org/ccp-synergy/)
-- **King Baudouin Foundation — Africa Prize 2027-2028** (; deadline —) [Terra Viva Grants](https://www.terravivagrants.org/kbf-africa-prize/)
-- **Water Air Food Awards — Awards for Water, Air and Food Initiatives** (; deadline —) [Terra Viva Grants](https://www.terravivagrants.org/humanitarian-water-air-food-awards/)
-- **Eisenhower Fellowships — Global Fellowship Program** (; deadline —) [Terra Viva Grants](https://www.terravivagrants.org/eisenhower-fellowships/)
-- **World Habitat — World Habitat Awards 2027** (; deadline —) [Terra Viva Grants](https://www.terravivagrants.org/world-habitat-awards/)
-- **Open Call: Grant Assistance for Grass-roots Human Security Projects** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/fellowships/open-call-grant-assistance-for-grass-roots-human-security-projects/)
-- **Submit Applications for Steve Biko and Black Consciousness Movement (South Africa)** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/fellowships/submit-applications-for-steve-biko-and-black-consciousness-movement-south-africa/)
-- **GIZ Uganda: Invitation to Tender for Supply and Delivery of Mining Training Equipment** (GIZ; deadline —) [GIZ tenders](https://www.giz.de/en/invitation-tender-supply-and-delivery-mining-training-equipment)
+- **Call for Enhancing Refugee Access to National Services, Economic Empowerment Opportunities and RLO Capacity in South Africa** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/fellowships/call-for-enhancing-refugee-access-to-national-services-economic-empowerment-opportunities-and-rlo-capacity-in-south-africa/)
+- **Request for Proposals: Provision of Baseline and Endline Survey Services (Uganda)** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/fellowships/request-for-proposals-provision-of-baseline-and-endline-survey-services-uganda/)
+- **Call for Proposals: Policy Review and Gap Analysis for Integrated Aquaculture–Horticulture and Small-Scale Fisheries (Namibia)** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/fellowships/call-for-proposals-policy-review-and-gap-analysis-for-integrated-aquaculture-horticulture-and-small-scale-fisheries-namibia/)
+- **Call for EOIs: Accelerating Safely Managed Sanitation through Market Development and Innovative Financing in Indonesia** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/fellowships/call-for-eois-accelerating-safely-managed-sanitation-through-market-development-and-innovative-financing-in-indonesia/)
+- **Call for Applications: GEF Small Grants Program National Steering Committee Membership (Pakistan)** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/fellowships/call-for-applications-gef-small-grants-program-national-steering-committee-membership-pakistan/)
+- **Applications Open: UNFPA Tunisia 11th Country Programme NGO/CSO Partnership Call** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/fellowships/applications-open-unfpa-tunisia-11th-country-programme-ngo-cso-partnership-call/)
+- **Apply for Healthy Livelihoods for Community Health Workers Program (Zimbabwe)** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/fellowships/apply-for-healthy-livelihoods-for-community-health-workers-program-zimbabwe/)
+- **DELTAS Africa Platform Track E Cardiometabolic Disease Implementation Research** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/fellowships/deltas-africa-platform-track-e-cardiometabolic-disease-implementation-research/)
+- **DELTAS Africa Platform Track D AI and Data-Driven Discovery Research** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/fellowships/deltas-africa-platform-track-d-ai-and-data-driven-discovery-research/)
+- **DELTAS Africa Platform: Infectious Disease Clinical Research** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/fellowships/deltas-africa-platform-infectious-disease-clinical-research/)
+- **DELTAS Africa Platform Track B Mental Health Research** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/fellowships/deltas-africa-platform-track-b-mental-health-research/)
+- **Individual Consultancy: Mid-Term Evaluation of the State-building and Reconcilia** (UNDP; deadline —) [UNDP notices](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52742)
+- **Coordonner la mise en mise en Programme Multisectoriel de soutien à l’entreprene** (UNDP; deadline —) [UNDP notices](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52743)
 
 ## Scoring flags — needs human review
-- Sustainable Ocean Alliance — Ocean Leaders Fellowship
-- Cassava Technologies and AISCA — Africa AiPreneur Prize 2027
-- Gadfly Project — Software for Environmental Protection and Climate Change Mitigation
-- JSPS-UNU — Postdoctoral Fellowship Program in Sustainability Research
-- Institut für Auslandsbeziehungen — Networking Civil Societies
-- King Baudouin Foundation — Africa Prize 2027-2028
-- Water Air Food Awards — Awards for Water, Air and Food Initiatives
-- Eisenhower Fellowships — Global Fellowship Program
-- World Habitat — World Habitat Awards 2027
-- Open Call: Grant Assistance for Grass-roots Human Security Projects
-- Submit Applications for Steve Biko and Black Consciousness Movement (South Africa)
-- GIZ Uganda: Invitation to Tender for Supply and Delivery of Mining Training Equipment
+- Call for Enhancing Refugee Access to National Services, Economic Empowerment Opportunities and RLO Capacity in South Afr
+- Request for Proposals: Provision of Baseline and Endline Survey Services (Uganda)
+- Call for Proposals: Policy Review and Gap Analysis for Integrated Aquaculture–Horticulture and Small-Scale Fisheries (Na
+- Call for EOIs: Accelerating Safely Managed Sanitation through Market Development and Innovative Financing in Indonesia
+- Call for Applications: GEF Small Grants Program National Steering Committee Membership (Pakistan)
+- Applications Open: UNFPA Tunisia 11th Country Programme NGO/CSO Partnership Call
+- Apply for Healthy Livelihoods for Community Health Workers Program (Zimbabwe)
+- DELTAS Africa Platform Track E Cardiometabolic Disease Implementation Research
+- DELTAS Africa Platform Track D AI and Data-Driven Discovery Research
+- DELTAS Africa Platform: Infectious Disease Clinical Research
+- DELTAS Africa Platform Track B Mental Health Research
+- Individual Consultancy: Mid-Term Evaluation of the State-building and Reconcilia
+- Coordonner la mise en mise en Programme Multisectoriel de soutien à l’entreprene

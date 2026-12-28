@@ -1,5 +1,5 @@
-## Source health alert — 2026-12-27
+## Source health alert — 2026-12-28
 
-- **eu_ft_api** — 159 consecutive failures. Last error: `HTTPSConnectionPool(host='api.tech.ec.europa.eu', port=443): Read timed out. (read timeout=30)`
+- **eu_ft_api** — 160 consecutive failures. Last error: `500 Server Error: Internal Server Error for url: https://api.tech.ec.europa.eu/search-api/prod/rest/search?apiKey=SEDIA&text=Africa&pageSize=50&pageNumber=1`
 
 Fix or paste this into Claude for a patch.

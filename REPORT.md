@@ -1,5 +1,5 @@
 # Opportunity screener — open items
-_Updated 2026-12-27 · 742 open of 812 logged_
+_Updated 2026-12-28 · 752 open of 822 logged_
 
 | Deadline | Fit | Title | Source |
 |---|---|---|---|
@@ -745,3 +745,13 @@ _Updated 2026-12-27 · 742 open of 812 logged_
 | rolling | — | [DELTAS Africa Platform Track B Mental Health Research](https://www2.fundsforngos.org/fellowships/deltas-africa-platform-track-b-mental-health-research/) | fundsforNGOs |
 | rolling | — | [Individual Consultancy: Mid-Term Evaluation of the State-building and Reconcilia](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52742) | UNDP notices |
 | rolling | — | [Coordonner la mise en mise en Programme Multisectoriel de soutien à l’entreprene](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52743) | UNDP notices |
+| rolling | — | [Applications Open for Community Development Fund Support (Zambia)](https://www2.fundsforngos.org/individuals/applications-open-for-community-development-fund-support-zambia/) | fundsforNGOs |
+| rolling | — | [Call for Expression of Interest: Joint Management Approach of Logistics Services to UNHCR Uganda](https://www2.fundsforngos.org/fellowships/call-for-expression-of-interest-joint-management-approach-of-logistics-services-to-unhcr-uganda/) | fundsforNGOs |
+| rolling | — | [Call for Applications: Africa Climate Mobility Program](https://www2.fundsforngos.org/fellowships/call-for-applications-africa-climate-mobility-program/) | fundsforNGOs |
+| rolling | — | [Call for Proposals: Building STEM Pathways from School to Digital and Innovation Ecosystems for Girl](https://www2.fundsforngos.org/fellowships/call-for-proposals-building-stem-pathways-from-school-to-digital-and-innovation-ecosystems-for-girls-in-kigoma-tanzania/) | fundsforNGOs |
+| rolling | — | [Call for Proposals: IOM Consultancy to Assess Online Recruitment into Cyber-Scam Trafficking (Ethiop](https://www2.fundsforngos.org/fellowships/call-for-proposals-iom-consultancy-to-assess-online-recruitment-into-cyber-scam-trafficking-ethiopia/) | fundsforNGOs |
+| rolling | — | [Call for Proposals: EU CERC Grants for Business Support Organisations Advancing Circular Economy](https://www2.fundsforngos.org/fellowships/call-for-proposals-eu-cerc-grants-for-business-support-organisations-advancing-circular-economy/) | fundsforNGOs |
+| rolling | — | [Call for Applications: Study of the U.S. Institutes for Secondary Educators (Mongolia)](https://www2.fundsforngos.org/fellowships/call-for-applications-study-of-the-u-s-institutes-for-secondary-educators-mongolia/) | fundsforNGOs |
+| rolling | — | [Call for EOI: Fulbright Teaching Excellence and Achievement Program (Papua New Guinea)](https://www2.fundsforngos.org/fellowships/call-for-eoi-fulbright-teaching-excellence-and-achievement-program-papua-new-guinea/) | fundsforNGOs |
+| rolling | — | [Apply for LEO Foundation Dr Abildgaard Fellowships (Denmark)](https://www2.fundsforngos.org/cat/apply-for-leo-foundation-dr-abildgaard-fellowships-denmark/) | fundsforNGOs |
+| rolling | — | [Call for Proposals: Biosolutions Grand Solutions (Denmark)](https://www2.fundsforngos.org/fellowships/call-for-proposals-biosolutions-grand-solutions-denmark/) | fundsforNGOs |

@@ -1,6 +1,6 @@
-## Source health alert — 2026-12-29
+## Source health alert — 2026-12-30
 
-- **impactfunding** — 2 consecutive failures. Last error: `Impact Funding: no roundup post found in feed`
-- **eu_ft_api** — 161 consecutive failures. Last error: `500 Server Error: Internal Server Error for url: https://api.tech.ec.europa.eu/search-api/prod/rest/search?apiKey=SEDIA&text=Africa&pageSize=50&pageNumber=1`
+- **impactfunding** — 3 consecutive failures. Last error: `Impact Funding: no roundup post found in feed`
+- **eu_ft_api** — 162 consecutive failures. Last error: `500 Server Error: Internal Server Error for url: https://api.tech.ec.europa.eu/search-api/prod/rest/search?apiKey=SEDIA&text=Africa&pageSize=50&pageNumber=1`
 
 Fix or paste this into Claude for a patch.

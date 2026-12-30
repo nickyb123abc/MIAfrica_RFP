@@ -1,50 +1,20 @@
-## 23 new opportunity item(s) — 2026-12-29
+## 8 new opportunity item(s) — 2026-12-30
 
-- **Environmental Conservation Grants for Kenyan NGOs: Funding Opportunities for Wildlife Protection, Habitat Restoration and Community Conservation** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/cat/environmental-conservation-grants-for-kenyan-ngos-funding-opportunities-for-wildlife-protection-habitat-restoration-and-community-conservation/)
-- **Grassroots Human Security Funding for Kenyan NGOs: Grants for Clean Water, Food Security and Community Infrastructure** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/cat/grassroots-human-security-funding-for-kenyan-ngos-grants-for-clean-water-food-security-and-community-infrastructure/)
-- **How NGOs in Uganda Can Access Corporate Funding for Rural Education, School Infrastructure and Learning Resources** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-ngos-in-uganda-can-access-corporate-funding-for-rural-education-school-infrastructure-and-learning-resources/)
-- **How Kenyan NGOs Can Secure Grants for Civic Technology, Citizen Engagement and Digital Accountability** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-kenyan-ngos-can-secure-grants-for-civic-technology-citizen-engagement-and-digital-accountability/)
-- **How Kenyan NGOs Can Build Partnerships with United Nations Agencies: A Practical Guide to Funding and Collaboration** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-kenyan-ngos-can-build-partnerships-with-united-nations-agencies-a-practical-guide-to-funding-and-collaboration/)
-- **How African NGOs Can Survive the Global Aid Funding Crisis: Donor Diversification, Local Philanthropy and Grant Acquisition Strategies for 2027** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-african-ngos-can-survive-the-global-aid-funding-crisis-donor-diversification-local-philanthropy-and-grant-acquisition-strategies-for-2027/)
-- **How Nigerian NGOs Can Find Small Grants for Women’s Rights, Girls’ Education and Economic Empowerment** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-nigerian-ngos-can-find-small-grants-for-womens-rights-girls-education-and-economic-empowerment/)
-- **International Humanitarian Grants for African NGOs in 2027: Donor Priorities, Funding Opportunities and Fundraising Strategies** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/cat/international-humanitarian-grants-for-african-ngos-in-2027-donor-priorities-funding-opportunities-and-fundraising-strategies/)
-- **International Climate Grants for African NGOs: Donor Priorities, Funding Opportunities and Application Strategies for 2027** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/articles-searching-grants-and-donors/international-climate-grants-for-african-ngos-donor-priorities-funding-opportunities-and-application-strategies-for-2027/)
-- **Epidemic Preparedness Grants for Kenyan NGOs: Funding Opportunities and Strategies for Strengthening Community Health Systems** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/articles-searching-grants-and-donors/epidemic-preparedness-grants-for-kenyan-ngos-funding-opportunities-and-strategies-for-strengthening-community-health-systems/)
-- **AI Grants for African NGOs: International Donors, Emerging Funding Opportunities and Application Strategies** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/articles-searching-grants-and-donors/ai-grants-for-african-ngos-international-donors-emerging-funding-opportunities-and-application-strategies/)
-- **How Nigerian NGOs Can Secure Environmental Conservation Grants for Deforestation, Pollution Control and Biodiversity Protection** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-nigerian-ngos-can-secure-environmental-conservation-grants-for-deforestation-pollution-control-and-biodiversity-protection/)
-- **How Nigerian NGOs Can Secure Grassroots Human Security Grants for Poverty Reduction and Community Development** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-nigerian-ngos-can-secure-grassroots-human-security-grants-for-poverty-reduction-and-community-development/)
-- **Corporate Funding for Child Education in Kenya: A Practical Guide to Finding Business Partners and Education Grants** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/articles-searching-grants-and-donors/corporate-funding-for-child-education-in-kenya-a-practical-guide-to-finding-business-partners-and-education-grants/)
-- **Digital Innovation for Civic Participation in Nigeria: Funding Opportunities, Digital Tools and NGO Strategies** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/articles-searching-grants-and-donors/digital-innovation-for-civic-participation-in-nigeria-funding-opportunities-digital-tools-and-ngo-strategies/)
-- **UN Partnerships for Nigerian NGOs: How to Access Funding and Collaborate with UN Development and Humanitarian Agencies** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/articles-searching-grants-and-donors/un-partnerships-for-nigerian-ngos-how-to-access-funding-and-collaborate-with-un-development-and-humanitarian-agencies/)
-- **How South African NGOs Can Navigate Funding Reductions: Corporate Giving, Social Enterprise and Alternative Grants in 2027** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-south-african-ngos-can-navigate-funding-reductions-corporate-giving-social-enterprise-and-alternative-grants-in-2027/)
-- **Humanitarian Funding for South African NGOs: Exploring International Grants for Disaster Relief, Food Security and Vulnerable Communities in 2027** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/articles-searching-grants-and-donors/humanitarian-funding-for-south-african-ngos-exploring-international-grants-for-disaster-relief-food-security-and-vulnerable-communities-in-2027/)
-- **How South African NGOs Can Access International Climate Finance and Just Transition Funding in 2027** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-south-african-ngos-can-access-international-climate-finance-and-just-transition-funding-in-2027/)
-- **How Nigerian NGOs Can Secure Funding for Epidemic Preparedness, Disease Surveillance and Community Health** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-nigerian-ngos-can-secure-funding-for-epidemic-preparedness-disease-surveillance-and-community-health/)
-- **How South African NGOs Can Secure AI Funding from Corporate, Government and International Donors** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-south-african-ngos-can-secure-ai-funding-from-corporate-government-and-international-donors/)
-- **Coordonner la mise en mise en Programme Multisectoriel de soutien à l’entreprene** (UNDP; deadline —) [UNDP notices](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52821)
-- **Recrutement de Cabinets pour la mise en place du LTA-Evaluation HACT** (UNDP; deadline —) [UNDP notices](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52826)
+- **WIN WIN Award — Re:economy 2027** (; deadline —) [Terra Viva Grants](https://www.terravivagrants.org/win-win-award-2027/)
+- **African Investigative Journalism Network — Investigative Story Grants and Mentorship Program** (; deadline —) [Terra Viva Grants](https://www.terravivagrants.org/investigative-story-grants/)
+- **Campus France — Research Cooperation between France and Morocco** (; deadline —) [Terra Viva Grants](https://www.terravivagrants.org/phc-toubkal/)
+- **NextWorldNow Community Investments — Community Grants 2027** (; deadline —) [Terra Viva Grants](https://www.terravivagrants.org/community-investment-grants/)
+- **Banyan Software Foundation — AI Solutions to Social and Environmental Challenges** (; deadline —) [Terra Viva Grants](https://www.terravivagrants.org/banyan-propulsion-prize/)
+- **Together Women Rise — Empowering Women and Girls living in Extreme Poverty** (; deadline —) [Terra Viva Grants](https://www.terravivagrants.org/empowering-women-in-extreme-poverty/)
+- **The Ultimate 2027 Donor Research Cheat Sheet for Emergency and Humanitarian Equipment Grants in Africa** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/articles-searching-grants-and-donors/the-ultimate-2027-donor-research-cheat-sheet-for-emergency-and-humanitarian-equipment-grants-in-africa/)
+- **12 Potential Funding Sources for NGOs Seeking Boats, Water Ambulances and Marine Equipment in Africa** (; deadline —) [fundsforNGOs](https://www2.fundsforngos.org/articles-searching-grants-and-donors/12-potential-funding-sources-for-ngos-seeking-boats-water-ambulances-and-marine-equipment-in-africa/)
 
 ## Scoring flags — needs human review
-- Environmental Conservation Grants for Kenyan NGOs: Funding Opportunities for Wildlife Protection, Habitat Restoration an
-- Grassroots Human Security Funding for Kenyan NGOs: Grants for Clean Water, Food Security and Community Infrastructure
-- How NGOs in Uganda Can Access Corporate Funding for Rural Education, School Infrastructure and Learning Resources
-- How Kenyan NGOs Can Secure Grants for Civic Technology, Citizen Engagement and Digital Accountability
-- How Kenyan NGOs Can Build Partnerships with United Nations Agencies: A Practical Guide to Funding and Collaboration
-- How African NGOs Can Survive the Global Aid Funding Crisis: Donor Diversification, Local Philanthropy and Grant Acquisit
-- How Nigerian NGOs Can Find Small Grants for Women’s Rights, Girls’ Education and Economic Empowerment
-- International Humanitarian Grants for African NGOs in 2027: Donor Priorities, Funding Opportunities and Fundraising Stra
-- International Climate Grants for African NGOs: Donor Priorities, Funding Opportunities and Application Strategies for 20
-- Epidemic Preparedness Grants for Kenyan NGOs: Funding Opportunities and Strategies for Strengthening Community Health Sy
-- AI Grants for African NGOs: International Donors, Emerging Funding Opportunities and Application Strategies
-- How Nigerian NGOs Can Secure Environmental Conservation Grants for Deforestation, Pollution Control and Biodiversity Pro
-- How Nigerian NGOs Can Secure Grassroots Human Security Grants for Poverty Reduction and Community Development
-- Corporate Funding for Child Education in Kenya: A Practical Guide to Finding Business Partners and Education Grants
-- Digital Innovation for Civic Participation in Nigeria: Funding Opportunities, Digital Tools and NGO Strategies
-- UN Partnerships for Nigerian NGOs: How to Access Funding and Collaborate with UN Development and Humanitarian Agencies
-- How South African NGOs Can Navigate Funding Reductions: Corporate Giving, Social Enterprise and Alternative Grants in 20
-- Humanitarian Funding for South African NGOs: Exploring International Grants for Disaster Relief, Food Security and Vulne
-- How South African NGOs Can Access International Climate Finance and Just Transition Funding in 2027
-- How Nigerian NGOs Can Secure Funding for Epidemic Preparedness, Disease Surveillance and Community Health
-- How South African NGOs Can Secure AI Funding from Corporate, Government and International Donors
-- Coordonner la mise en mise en Programme Multisectoriel de soutien à l’entreprene
-- Recrutement de Cabinets pour la mise en place du LTA-Evaluation HACT
+- WIN WIN Award — Re:economy 2027
+- African Investigative Journalism Network — Investigative Story Grants and Mentorship Program
+- Campus France — Research Cooperation between France and Morocco
+- NextWorldNow Community Investments — Community Grants 2027
+- Banyan Software Foundation — AI Solutions to Social and Environmental Challenges
+- Together Women Rise — Empowering Women and Girls living in Extreme Poverty
+- The Ultimate 2027 Donor Research Cheat Sheet for Emergency and Humanitarian Equipment Grants in Africa
+- 12 Potential Funding Sources for NGOs Seeking Boats, Water Ambulances and Marine Equipment in Africa

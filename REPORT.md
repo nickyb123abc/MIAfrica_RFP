@@ -1,5 +1,5 @@
 # Opportunity screener — open items
-_Updated 2026-12-29 · 775 open of 845 logged_
+_Updated 2026-12-30 · 783 open of 853 logged_
 
 | Deadline | Fit | Title | Source |
 |---|---|---|---|
@@ -778,3 +778,11 @@ _Updated 2026-12-29 · 775 open of 845 logged_
 | rolling | — | [How South African NGOs Can Secure AI Funding from Corporate, Government and International Donors](https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-south-african-ngos-can-secure-ai-funding-from-corporate-government-and-international-donors/) | fundsforNGOs |
 | rolling | — | [Coordonner la mise en mise en Programme Multisectoriel de soutien à l’entreprene](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52821) | UNDP notices |
 | rolling | — | [Recrutement de Cabinets pour la mise en place du LTA-Evaluation HACT](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52826) | UNDP notices |
+| rolling | — | [WIN WIN Award — Re:economy 2027](https://www.terravivagrants.org/win-win-award-2027/) | Terra Viva Grants |
+| rolling | — | [African Investigative Journalism Network — Investigative Story Grants and Mentorship Program](https://www.terravivagrants.org/investigative-story-grants/) | Terra Viva Grants |
+| rolling | — | [Campus France — Research Cooperation between France and Morocco](https://www.terravivagrants.org/phc-toubkal/) | Terra Viva Grants |
+| rolling | — | [NextWorldNow Community Investments — Community Grants 2027](https://www.terravivagrants.org/community-investment-grants/) | Terra Viva Grants |
+| rolling | — | [Banyan Software Foundation — AI Solutions to Social and Environmental Challenges](https://www.terravivagrants.org/banyan-propulsion-prize/) | Terra Viva Grants |
+| rolling | — | [Together Women Rise — Empowering Women and Girls living in Extreme Poverty](https://www.terravivagrants.org/empowering-women-in-extreme-poverty/) | Terra Viva Grants |
+| rolling | — | [The Ultimate 2027 Donor Research Cheat Sheet for Emergency and Humanitarian Equipment Grants in Afri](https://www2.fundsforngos.org/articles-searching-grants-and-donors/the-ultimate-2027-donor-research-cheat-sheet-for-emergency-and-humanitarian-equipment-grants-in-africa/) | fundsforNGOs |
+| rolling | — | [12 Potential Funding Sources for NGOs Seeking Boats, Water Ambulances and Marine Equipment in Africa](https://www2.fundsforngos.org/articles-searching-grants-and-donors/12-potential-funding-sources-for-ngos-seeking-boats-water-ambulances-and-marine-equipment-in-africa/) | fundsforNGOs |

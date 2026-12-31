@@ -1,5 +1,5 @@
 # Opportunity screener — open items
-_Updated 2026-12-30 · 783 open of 853 logged_
+_Updated 2026-12-31 · 787 open of 857 logged_
 
 | Deadline | Fit | Title | Source |
 |---|---|---|---|
@@ -786,3 +786,7 @@ _Updated 2026-12-30 · 783 open of 853 logged_
 | rolling | — | [Together Women Rise — Empowering Women and Girls living in Extreme Poverty](https://www.terravivagrants.org/empowering-women-in-extreme-poverty/) | Terra Viva Grants |
 | rolling | — | [The Ultimate 2027 Donor Research Cheat Sheet for Emergency and Humanitarian Equipment Grants in Afri](https://www2.fundsforngos.org/articles-searching-grants-and-donors/the-ultimate-2027-donor-research-cheat-sheet-for-emergency-and-humanitarian-equipment-grants-in-africa/) | fundsforNGOs |
 | rolling | — | [12 Potential Funding Sources for NGOs Seeking Boats, Water Ambulances and Marine Equipment in Africa](https://www2.fundsforngos.org/articles-searching-grants-and-donors/12-potential-funding-sources-for-ngos-seeking-boats-water-ambulances-and-marine-equipment-in-africa/) | fundsforNGOs |
+| rolling | — | [Applications Open: Grant Assistance for Grassroots Human Security Projects (Namibia)](https://www2.fundsforngos.org/fellowships/applications-open-grant-assistance-for-grassroots-human-security-projects-namibia/) | fundsforNGOs |
+| rolling | — | [Business Plan Development Support to Farmer Organizations](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52839) | UNDP notices |
+| rolling | — | [Consultant - Technical Capacity for IEC Electoral Operations](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52840) | UNDP notices |
+| rolling | — | [RFP - NDC 3.0-Aligned Green Investment Portfolio and Capacity Building for Banka](https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52846) | UNDP notices |

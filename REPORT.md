@@ -1,11 +1,8 @@
 # Opportunity screener — open items
-_Updated 2026-12-31 · 787 open of 857 logged_
+_Updated 2027-01-01 · 784 open of 857 logged_
 
 | Deadline | Fit | Title | Source |
 |---|---|---|---|
-| 2026-12-31 | 46.2 | [Locally-led development initiatives](https://tinyurl.com/bdhnuzte) | @AfricanNGOs Jun-Jul roundup |
-| 2026-12-31 | — | [SLA BoostHer Program for Young Nigerian Women Entrepreneurs](https://www2.fundsforngos.org/individuals/sla-boosther-program-for-young-nigerian-women-entrepreneurs/) | fundsforNGOs |
-| 2026-12-31 | — | [Jasiri Talent Investor Cohort 9 for Food Systems Entrepreneurs](https://www2.fundsforngos.org/individuals/jasiri-talent-investor-cohort-9-for-food-systems-entrepreneurs/) | fundsforNGOs |
 | 2027-01-15 | — | [Ghent University — Doctoral Scholarships for Candidates from the Global South](https://www.terravivagrants.org/ghent-university-doctoral-scholarships/) | Terra Viva Grants |
 | 2027-03-15 | — | [MasterCard Foundation — Scholarships for Africans at American University of Beirut](https://www.terravivagrants.org/scholarships-american-university-of-beirut/) | Terra Viva Grants |
 | 2027-03-31 | 53.8 | [Pandemic prevention, preparedness & response](https://tinyurl.com/yr9hhy5b) | @AfricanNGOs Jun-Jul roundup |
